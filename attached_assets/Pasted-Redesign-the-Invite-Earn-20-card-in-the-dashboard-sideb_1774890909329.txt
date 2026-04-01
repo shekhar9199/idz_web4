@@ -1,0 +1,81 @@
+Redesign the “Invite & Earn ₹20” card in the dashboard sidebar so it looks more premium, compact, and visually clean.
+
+Important:
+- This is only for the sidebar referral/promotional card
+- Do not redesign the whole sidebar
+- Keep the current dark iDigitalZone theme
+- Keep the CTA functionality intact
+- Keep it responsive
+- The card should fit naturally inside the sidebar without feeling crowded
+
+Main goal:
+The current “Invite & Earn ₹20” card looks too bulky and text-heavy for a sidebar.
+I want it redesigned into a cleaner, more premium sidebar promo card that is easier to scan and looks better.
+
+What to improve:
+
+1. Overall card design
+- Make it feel like a premium promotional widget
+- Use a cleaner layout with better padding and spacing
+- Slightly reduce visual heaviness
+- Better rounded corners, border, and subtle shadow/glow
+- Keep it attractive, but not overly flashy
+
+2. Content hierarchy
+Redesign the content to be simpler and more effective:
+- Main title: Invite & Earn ₹20
+- Short subtitle like:
+  - “Earn rewards for every successful referral”
+  OR
+  - “Share your referral code and earn instantly”
+
+- Keep the detailed steps hidden or minimized
+- Do NOT show too much paragraph text directly in the sidebar
+
+3. Better layout direction
+Use a compact structure like:
+- small icon or gift/reward badge
+- title
+- short one-line subtitle
+- small CTA arrow/button area
+
+Optional:
+- Add a tiny badge like “Referral Bonus”
+- Add a subtle gradient accent background
+
+4. Reduce clutter
+- Remove or reduce the 3 long bullet/step lines from the card body
+- If steps are important, convert them into:
+  - a tooltip
+  - expandable mini section
+  - or much shorter micro-copy
+
+Example shorter copy:
+- “Share code”
+- “Friend joins”
+- “Both earn ₹20”
+
+5. CTA treatment
+- Keep the right-side arrow or CTA, but make it more polished
+- Card should feel clickable
+- Add subtle hover effect to entire card
+
+6. Visual styling
+- Keep purple/violet accent if it matches the referral theme, but make it more refined
+- Use a premium gradient, not a loud one
+- Better icon styling
+- Better text contrast
+- More elegant than the current blocky version
+
+7. Sidebar fit
+- Ensure the card height is controlled
+- It should not dominate too much space in the sidebar
+- It should feel like a useful promo widget, not a large banner
+
+8. Final result
+The Invite & Earn card should look:
+- more premium
+- cleaner
+- more compact
+- easier to scan
+- better aligned with the rest of the sidebar design

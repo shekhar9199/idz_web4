@@ -1,0 +1,60 @@
+Redesign the website footer to look more premium, modern, and cleaner while keeping the same backend logic, routes, links, and functionality unchanged.
+
+Important:
+- Remove the entire “Quick Links” section completely
+- Do NOT change backend logic
+- Do NOT change navigation logic
+- Do NOT change existing link functionality
+- Only redesign the footer UI and layout
+
+Goals:
+- Make the footer feel premium and polished
+- Improve spacing, hierarchy, and visual balance
+- Make it match the dark futuristic iDigitalZone branding
+- Reduce empty/unbalanced layout after removing Quick Links
+- Keep it responsive and elegant on all screen sizes
+
+Required changes:
+1. Remove the “Quick Links” column entirely
+2. Rebalance the footer layout after removing it
+3. Keep the iDigitalZone brand/info section
+4. Keep the Support section
+5. Keep the Follow Us section
+6. Keep the bottom row with copyright and policy links
+7. Improve typography, spacing, icon styling, and section alignment
+8. Make social icons look more premium with better hover states
+9. Use subtle borders, soft glow, dark navy background, and modern SaaS styling
+10. Improve the brand block with:
+   - logo
+   - stronger brand name
+   - short clean description
+11. Improve Support section with better spacing and readability
+12. Improve bottom bar so copyright on left and legal links on right feel balanced
+13. Ensure mobile layout stacks beautifully without feeling crowded
+14. Keep the footer compact but visually rich
+
+Style direction:
+- Dark navy / deep blue background
+- Cyan/teal accent glow
+- Soft separators
+- Clean white headings
+- Muted secondary text
+- Rounded icon containers
+- Glassmorphism / premium SaaS feel
+- Smooth hover transitions
+
+Suggested layout:
+- Desktop: 3 columns
+  1. Brand/info
+  2. Support
+  3. Follow us
+- Bottom row:
+  - copyright left
+  - privacy policy + terms right
+- Mobile:
+  - stacked sections with comfortable spacing
+
+Output:
+Update the existing React + Tailwind footer code only.
+Keep all current data, links, click handlers, and backend logic the same.
+Do not redesign other sections.

@@ -1,0 +1,87 @@
+Redesign the “Our Services / Top Services” section UI to look more premium, modern, and conversion-focused while keeping all existing backend logic, data mapping, click handlers, routing, and state management exactly the same.
+
+Important:
+- Do NOT change backend logic
+- Do NOT change API calls
+- Do NOT change business logic
+- Do NOT change card click actions or button functionality
+- Only improve the frontend UI, layout, spacing, typography, colors, responsiveness, and visual hierarchy
+
+Goals:
+- Make the section look cleaner and more premium
+- Improve readability and card balance
+- Reduce the heavy flat look of the colored top areas
+- Make both service cards feel more polished and modern
+- Improve CTA button styling
+- Keep the dark futuristic iDigitalZone theme
+- Make it more visually impressive on desktop and mobile
+
+Section improvements:
+1. Keep the section heading but improve hierarchy:
+   - Small badge: “Our Services”
+   - Main heading: “Choose from Our Top Services”
+   - Subtitle: “Select the perfect plan for your business needs”
+   - Better spacing and alignment between badge, heading, and subtitle
+
+2. Redesign the service cards:
+   - Use premium glassmorphism / dark SaaS style cards
+   - Rounded corners
+   - Subtle border
+   - Soft shadow + glow
+   - Better internal spacing
+   - Better separation between header and content
+   - Keep each card visually rich but not overcrowded
+
+3. Improve the card header area:
+   - Replace the large flat color block with a more elegant gradient header strip
+   - Keep icon, title, and pricing
+   - Make title stronger and pricing clearer
+   - Make icon container more premium with soft glow and translucent background
+
+4. Improve card body:
+   - Better text readability for the description
+   - Better spacing between bullet points
+   - Use cleaner check icons
+   - Improve alignment and typography of the list
+   - Make the content area breathe more
+
+5. Improve CTA button:
+   - Replace the current plain outline button with a premium full-width button
+   - Strong hover state
+   - Smooth transition
+   - Right arrow icon can stay
+   - Button text should remain “View Details”
+   - Button should feel more clickable and modern
+
+6. Layout:
+   - Keep 2-card grid on desktop
+   - Stack nicely on tablet/mobile
+   - Maintain equal card height if possible
+   - Improve spacing between cards and section margins
+
+7. Theme direction:
+   - Dark navy background
+   - Cyan/teal accents for Meta Ads
+   - Purple/violet accents for App Premium Subscriptions
+   - Subtle gradients
+   - Soft glow
+   - Modern SaaS landing page aesthetic
+   - Premium but not flashy
+
+8. Micro-interactions:
+   - Card hover lift
+   - Border glow on hover
+   - Button hover animation
+   - Smooth transitions throughout
+
+9. Typography:
+   - Stronger service titles
+   - Cleaner pricing display
+   - Better subtitle contrast
+   - Better spacing and line-height for descriptions and features
+
+10. Code output:
+   - Update only the frontend UI code for this section
+   - Keep all existing props, handlers, mapping, navigation, and backend logic untouched
+   - Use React + Tailwind CSS
+   - Produce production-ready responsive code

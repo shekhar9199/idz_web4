@@ -1,0 +1,92 @@
+Redesign the current /dashboard/profile page for web use.
+
+Important:
+- The current page feels like a mobile app profile screen
+- For web, I do NOT want an app-style profile hub
+- Redesign it into a proper web Account / Profile Settings page
+- Keep existing routing and functionality intact
+- Keep sidebar, top navbar, and overall dark iDigitalZone theme unchanged
+
+Main goal:
+Make the Profile page useful and appropriate for web.
+It should feel like an account management/settings page, not a mobile app profile menu.
+
+What to change:
+1. Remove the current mobile-style profile layout feel
+- Remove the app-like stacked menu design style
+- Remove unnecessary “About App” mobile-style treatment
+- Reduce the feeling of this being a phone settings screen
+
+2. Turn it into a proper web profile/account page
+Design a premium dark account page with sections such as:
+- Profile Overview
+- Personal Information
+- Account Details
+- Security
+- Referral / DE ID
+- Quick Actions
+
+3. Suggested page structure
+
+A. Top profile summary card
+- user avatar
+- name
+- email
+- DE ID
+- account status badge
+- optional edit profile button
+
+B. Personal information section
+- Full Name
+- Email
+- Phone Number
+- optional address or other fields if available
+
+C. Account details section
+- DE ID
+- referral code / sponsor ID if relevant
+- joined date if available
+- wallet summary or linked account summary if useful
+
+D. Security section
+- Change password
+- Login/security status
+- optional 2FA placeholder UI if not implemented yet
+
+E. Quick actions section
+- Go to Settings
+- Bank Details
+- My Network
+- Sign Out
+
+4. Web design direction
+- premium dark dashboard style
+- larger section cards
+- clean 2-column layout on desktop where appropriate
+- stacked layout on mobile/tablet
+- subtle borders, elegant shadows, rounded corners
+- better spacing and alignment
+- make it feel like a proper SaaS account page
+
+5. Keep only useful content
+- remove mobile-app-only presentation choices
+- do not show unnecessary app-style rows if they are redundant with sidebar navigation
+- if “About App” is needed, make it a very small secondary info block, not a major menu item
+
+6. If some current items are redundant
+- Wallet, Orders, Subscriptions, Legal & Policies etc already exist in sidebar
+- do not repeat them as the main structure of the profile page unless placed under a compact Quick Links section
+- the page should focus on the user account itself, not duplicate navigation
+
+7. Technical requirements
+- keep current theme consistency
+- keep data bindings intact
+- preserve dropdown profile/settings/sign out functionality
+- make the page responsive
+- do not redesign unrelated pages
+
+Final result:
+- A proper web Account/Profile page
+- Less like an app settings menu
+- More like a premium dashboard account management page
+- Cleaner, more useful, and production-ready

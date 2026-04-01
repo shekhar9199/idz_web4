@@ -1,0 +1,50 @@
+Add a floating app download banner at the bottom of the screen that stays visible across the website, above the footer area, and can be dismissed by the user with a close (X) button.
+
+Important:
+- Keep all existing backend logic, routing, handlers, and APIs exactly the same
+- Do not change existing page content logic
+- Only add a frontend floating banner component
+- Banner should be dismissible and stay hidden after closing during the session using localStorage
+
+What I want:
+- A floating bottom app download banner for the website
+- It should appear fixed near the bottom of the screen
+- It should promote the Android app download
+- User should be able to close/cut the banner with an X icon
+- After closing, it should stay hidden until page refresh or preferably persist using localStorage
+- Keep the same dark premium iDigitalZone theme
+
+Banner content:
+- Small app icon on the left
+- Title: “Download IDZ App”
+- Subtitle: “Get faster access with our Android app”
+- One primary CTA button: “Download APK”
+- One close button on the top-right of the banner
+
+Design requirements:
+- Fixed bottom position
+- Centered horizontally on desktop
+- Responsive on mobile
+- Rounded corners
+- Dark glassmorphism style
+- Cyan/teal glow accent
+- Soft border and shadow
+- Smooth entrance animation
+- Smooth close animation
+- Premium modern SaaS look
+- Should not cover important content too aggressively
+- Add bottom spacing so it sits slightly above the screen edge
+
+Behavior:
+- Clicking “Download APK” should use the existing APK link/logic already in the project
+- Clicking X closes the banner
+- Use localStorage key like `idz_app_banner_closed` so dismissed state persists
+- Banner should not reappear if closed unless localStorage is cleared
+
+Responsive behavior:
+- Desktop: horizontal layout with icon, text, CTA, close button
+- Mobile: compact stacked or compressed layout that still looks clean
+- Ensure button remains visible and touch-friendly
+
+Output:
+Create production-ready React + Tailwind code for this floating banner component and integrate it without changing existing business logic.

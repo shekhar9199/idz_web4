@@ -1,0 +1,45 @@
+Redesign the “Download APK” card on the hero section to look cleaner, more premium, and less cluttered while keeping the same dark futuristic neon style of the website.
+
+Goal:
+Make the APK download card feel like a simple high-conversion action card, not a crowded mini-dashboard. Improve spacing, hierarchy, readability, and button alignment. The card should match the existing iDigitalZone landing page theme: dark navy background, cyan/teal glow accents, soft borders, rounded corners, subtle glassmorphism, and modern SaaS styling.
+
+Problems to fix:
+- Too many competing elements inside the card
+- Weak visual hierarchy
+- “ANDROID APK”, “Download APK”, “How to install”, and the bottom info line feel disconnected
+- Spacing is tight and the card looks messy
+- The CTA should be the clear main focus
+
+Redesign requirements:
+- Keep only one strong title: “Download IDZ App”
+- Add one short subtitle: “Get the Android app for faster access and better performance.”
+- Keep only one primary CTA button: “Download APK”
+- Keep one small secondary text link: “How to install”
+- Show a single subtle badge or metadata line: “Android APK · v1.0”
+- Remove unnecessary clutter and duplicated labels
+- Improve padding, spacing, and alignment
+- Make the button visually dominant
+- Make the install link subtle but still visible
+- Keep the card elegant, minimal, and polished
+- Ensure it is fully responsive on desktop, tablet, and mobile
+
+Preferred layout:
+- App icon on the left
+- Title and subtitle in the center/left area
+- Primary download button on the right
+- Small metadata row below the content
+- “How to install” should appear as a subtle text link below or beside the metadata, not as a competing action
+
+Style direction:
+- Dark glassmorphism card
+- Cyan/teal accent glow
+- Soft border with low-opacity neon outline
+- Smooth rounded corners
+- Clean typography with strong heading and muted supporting text
+- Modern premium SaaS aesthetic
+- Subtle hover effects on button and card
+- No overcrowding
+
+Output:
+Provide the updated UI code for this card only using React + Tailwind CSS.
+Make the code production-ready, responsive, and visually balanced.

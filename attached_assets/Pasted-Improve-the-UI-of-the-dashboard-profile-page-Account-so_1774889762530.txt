@@ -1,0 +1,98 @@
+Improve the UI of the /dashboard/profile page (“Account”) so it looks more premium, polished, and visually balanced, while keeping the current structure and functionality intact.
+
+Important:
+- Do not redesign the page from scratch
+- Keep the existing dark iDigitalZone theme
+- Keep current data bindings, routing, edit profile action, refresh action, and copy actions intact
+- Only improve the UI/UX, spacing, hierarchy, and polish
+- Keep it fully responsive
+
+Main goal:
+The page is better now, but it still feels a bit plain and boxy.
+I want it to feel more premium, cleaner, and more modern with better spacing, stronger hierarchy, and more refined cards.
+
+What to improve:
+
+1. Header section
+- Improve the “Account” page header
+- Better spacing between title and subtitle
+- Make the subtitle more subtle and elegant
+- Align the Refresh button better with the page header
+- Overall header should feel more premium and less flat
+
+2. Hero profile card
+Improve the top summary card:
+- Make the avatar area more refined and premium
+- Better spacing between avatar, name, email, DE ID badge, and status badge
+- Make the “Active” badge cleaner and more elegant
+- Improve the Edit Profile button styling
+- Refine the bottom stat row for:
+  - Wallet Balance
+  - Digi Coins
+  - Member Since
+- Make this section more balanced and visually rich without becoming flashy
+- Add subtle background glow/gradient depth if needed
+
+3. Section headings
+- Improve headings like:
+  - Personal Information
+  - Account Details
+  - Security
+  - Quick Actions
+- Make them more consistent, slightly more premium, and better spaced from their cards
+
+4. Information cards
+Improve the Personal Information and Account Details cards:
+- Better internal padding
+- Better row spacing
+- Better alignment of icons, labels, and values
+- Improve readability of labels vs values
+- Make the rows feel more structured and less empty
+- Refine copy icons so they feel aligned and intentional
+- Reduce the flat look of the cards
+
+5. Security card
+- Make the password row and account status row more polished
+- Better alignment between left info and right actions/status
+- Improve the “Change” action styling
+- Make the “Verified” badge look cleaner and more premium
+
+6. Quick Actions card
+- Improve spacing and row height
+- Make each quick action row feel more interactive and premium
+- Better icon background styling
+- Better hover states
+- Better arrow alignment
+- Make Sign Out stand out properly, but still fit the design
+
+7. Visual polish
+- Use slightly better card contrast from background
+- Refine shadows and borders
+- Improve corner radius consistency
+- Add subtle hover transitions
+- Improve spacing between sections
+- Reduce large empty feeling in some parts of the page
+- Make the whole layout feel more intentional
+
+8. Layout balance
+- Make the two-column layout feel more balanced on desktop
+- Ensure cards align nicely in height and spacing
+- Improve stacking on tablet/mobile
+- Avoid awkward gaps or oversized empty areas
+
+9. Typography
+- Strengthen hierarchy:
+  - page title
+  - user name
+  - values
+  - labels
+  - section headings
+- Make labels softer and values clearer
+- Improve consistency across the page
+
+10. Final requirement
+Keep the same page structure and content, but upgrade the UI so it feels:
+- more premium
+- more modern
+- more polished
+- more production-ready
